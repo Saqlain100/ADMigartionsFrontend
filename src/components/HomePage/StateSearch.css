@@ -1,0 +1,107 @@
+.state-section {
+  background: #fafafa;
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.state-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.state-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.state-btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eee;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.state-btn.active {
+  background: linear-gradient(120deg, #ff7a18, #ffcc00);
+  color: white;
+  box-shadow: 0 0 10px rgba(255, 153, 0, 0.5);
+}
+
+.state-name {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar-state {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.search-bar-state input {
+  width: 50%;
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.state-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.state-table th,
+.state-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.state-table th {
+  background: #ffb300;
+  color: #fff;
+}
+
+.check {
+  color: green;
+  font-weight: 700;
+}
+
+.cross {
+  color: red;
+  font-weight: 700;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+.pagination button {
+  background: #ffb300;
+  border: none;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,131 @@
+.table-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.table-container {
+  width: 90%;
+  max-width: 1100px;
+  overflow-x: auto;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.modern-table thead {
+  background: linear-gradient(135deg, #ff9900, #ff5f17);
+  color: #111;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modern-table th {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.modern-table tr:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transition: background 0.2s ease-in-out;
+}
+
+.occ-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.occ-code {
+  font-weight: 700;
+  color: #111;
+}
+
+.occ-title {
+  font-size: 0.85rem;
+  color: #222;
+}
+
+.visa-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+}
+
+.visa-code {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.visa-name {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.visa-law {
+  font-size: 0.7rem;
+  opacity: 0.6;
+  margin-top: 0.2rem;
+}
+
+/* === Icons === */
+.yes {
+  color: #19d17c;
+  font-size: 1.2rem;
+}
+
+.no {
+  color: #f05d5d;
+  font-size: 1.2rem;
+}
+
+/* === Sticky First Column === */
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  z-index: 1;
+}
+
+/* === Responsive Styling === */
+@media (max-width: 768px) {
+  .modern-table th,
+  .modern-table td {
+    padding: 0.8rem 0.4rem;
+    font-size: 0.8rem;
+  }
+
+  .occ-title {
+    display: none; /* Hide title text to save space */
+  }
+
+  .table-container {
+    width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  .modern-table th,
+  .modern-table td {
+    padding: 0.6rem 0.3rem;
+    font-size: 0.75rem;
+  }
+}
